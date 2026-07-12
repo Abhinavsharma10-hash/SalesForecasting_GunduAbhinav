@@ -14,6 +14,7 @@
 - [Deployment](#-deployment)
 - [Contributing](#-contributing)
 - [License](#-license)
+  DASHBOARD LIVE AT  :- [https://salesforecastinggunduabhinav-dinf9wahvq2cnykf837pqm.streamlit.app/]
 
 ## 🎯 Overview
 
@@ -357,7 +358,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Gundu Abhinav**
 - 📧 Email: abhinav.gundu@example.com
-- 🔗 GitHub: [@AbhinavGundu](https://github.com/AbhinavGundu)
+- 🔗 GitHub: [@AbhinavGundu](https://github.com/Abhinavsharma10-hash)
 - 💼 LinkedIn: [Abhinav Gundu]([https://linkedin.com/in/abhinav-gundu](https://www.linkedin.com/in/gundu-abhinav-547821378?utm_source=share_via&utm_content=profile&utm_medium=member_android))
 
 ## 🙏 Acknowledgments
@@ -510,3 +511,4 @@ You now have a complete Sales Forecasting & Demand Intelligence System with:
 - ✅ Comprehensive Documentation
 
 Happy Forecasting! 🚀
+
